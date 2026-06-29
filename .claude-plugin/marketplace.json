@@ -1,0 +1,17 @@
+{
+  "name": "korzhavin",
+  "owner": {
+    "name": "Женя Коржавин",
+    "url": "https://t.me/e_korzhavin"
+  },
+  "plugins": [
+    {
+      "name": "landing-audit",
+      "source": "./",
+      "description": "Агентная система аудита лендинга под рынок РФ: 9 агентов-аналитиков + оркестратор. Кидаешь ссылку — получаешь отчёт с приоритетами и советами.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "keywords": ["landing", "audit", "cro", "marketing", "лендинг", "аудит"]
+    }
+  ]
+}

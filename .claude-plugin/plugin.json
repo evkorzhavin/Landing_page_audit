@@ -1,0 +1,13 @@
+{
+  "name": "landing-audit",
+  "version": "1.0.0",
+  "description": "Агентная система аудита лендинга под рынок РФ: 9 агентов-аналитиков (SEO, UX, юзабилити, дизайн, копирайтинг, психология, ROI, право РФ, скорость) + оркестратор. Кидаешь ссылку — получаешь отчёт с приоритетами и советами. Русский, без нейрослопа, со скептицизмом.",
+  "author": {
+    "name": "Женя Коржавин",
+    "url": "https://t.me/e_korzhavin"
+  },
+  "homepage": "https://github.com/evkorzhavin/Landing_page_audit",
+  "repository": "https://github.com/evkorzhavin/Landing_page_audit",
+  "license": "MIT",
+  "keywords": ["landing", "audit", "cro", "seo", "ux", "marketing", "russian", "лендинг", "аудит", "конверсия"]
+}

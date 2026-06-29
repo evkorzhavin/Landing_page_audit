@@ -1,0 +1,8 @@
+# Локальные отчёты и временные файлы
+/reports/
+*.local.md
+.DS_Store
+node_modules/
+.env
+.env.*
+/tmp/
